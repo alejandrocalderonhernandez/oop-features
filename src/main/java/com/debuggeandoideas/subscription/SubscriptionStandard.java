@@ -1,5 +1,7 @@
 package com.debuggeandoideas.subscription;
 
-//price 150
+/*
+ * Implement with yor preferred field
+ */
 public class SubscriptionStandard {
 }
