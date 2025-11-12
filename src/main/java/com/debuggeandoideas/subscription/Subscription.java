@@ -8,11 +8,11 @@ import lombok.extern.java.Log;
 @AllArgsConstructor
 @Log
 public abstract class Subscription {
-    private String name;
-    private Double price;
-    private boolean hasAds;
-    private String quality;
-    private int screens;
+    protected String name;
+    protected Double price;
+    protected boolean hasAds;
+    protected String quality;
+    protected int screens;
 
     /*
      * implement in child classes
